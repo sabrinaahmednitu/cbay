@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --cb-ink: #12263a;
+  --cb-muted: #5d6b7a;
+  --cb-line: #dfe5ea;
+  --cb-paper: #ffffff;
+  --cb-sand: #f4f1ea;
+  --cb-teal: #0e6b66;
+  --cb-teal-dark: #0a4f4b;
+  --cb-amber: #f2a516;
+  --cb-coral: #e8553d;
+  --cb-danger: #c0392b;
+}
+
+@theme inline {
+  --color-ink: var(--cb-ink);
+  --color-muted: var(--cb-muted);
+  --color-line: var(--cb-line);
+  --color-paper: var(--cb-paper);
+  --color-sand: var(--cb-sand);
+  --color-teal: var(--cb-teal);
+  --color-teal-dark: var(--cb-teal-dark);
+  --color-amber: var(--cb-amber);
+  --color-coral: var(--cb-coral);
+  --color-danger: var(--cb-danger);
+  --font-sans: "Manrope Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--cb-paper);
+  color: var(--cb-ink);
+  font-family: "Manrope Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+a {
+  color: var(--cb-teal);
+}
+
+.field {
+  width: 100%;
+  height: 36px;
+  border: 1px solid #c3ccd4;
+  border-radius: 6px;
+  padding: 0 10px;
+  background: #fff;
+  font: inherit;
+  color: var(--cb-ink);
+}
+.field:focus {
+  outline: 2px solid color-mix(in srgb, var(--cb-teal) 45%, transparent);
+  border-color: var(--cb-teal);
+}
+.field[aria-invalid="true"] {
+  border-color: var(--cb-danger);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 999px;
+  padding: 0 22px;
+  height: 40px;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid transparent;
+  text-decoration: none;
+}
+.btn-primary {
+  background: var(--cb-teal);
+  color: #fff;
+}
+.btn-primary:hover {
+  background: var(--cb-teal-dark);
+}
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn-ghost {
+  background: #fff;
+  color: var(--cb-teal);
+  border-color: var(--cb-teal);
+}
+.btn-danger {
+  background: var(--cb-danger);
+  color: #fff;
+}
+.btn-sm {
+  height: 32px;
+  padding: 0 14px;
+  font-size: 13px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--cb-line);
+  border-radius: 8px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
